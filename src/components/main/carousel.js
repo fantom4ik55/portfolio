@@ -25,6 +25,12 @@ const projects = [
     alt: 'MisterProf',
     title: 'misterprof',
   },
+   {
+    href: 'https://море-цветов.shop/',
+    image: '/img/greenery.png',
+    alt: 'greenery',
+    title: 'greenery',
+  },
   {
     href: 'https://waveanapa.ru/',
     image: '/img/waveanapa.png',
@@ -55,6 +61,7 @@ const projects = [
     alt: 'housestaff',
     title: 'housestaff',
   },
+  
 ];
 
 function Carousel() {
