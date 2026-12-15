@@ -1010,9 +1010,7 @@ a.hero__info-title:hover {
     width: 20rem;
     height: 20rem;
   }
-  .carousel__button {
-    display: none;
-  }
+  
   .carousel__button--prev {
     left: 10px;
   }
