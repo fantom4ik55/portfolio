@@ -26,7 +26,7 @@ const projects = [
     title: 'misterprof',
   },
    {
-    href: 'https://море-цветов.shop/',
+    href: 'https://greenerys.ru/',
     image: '/img/greenery.png',
     alt: 'greenery',
     title: 'greenery',
