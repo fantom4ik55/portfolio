@@ -27,7 +27,7 @@ const projects = [
   },
    {
     href: 'https://greenerys.ru/',
-    image: '/img/greenery.png',
+    image: '/img/greenery.jpg',
     alt: 'greenery',
     title: 'greenery',
   },
